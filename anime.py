@@ -4,7 +4,7 @@ with open("jikan.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 anime_list = data["data"]
-genre_list = data["data"][25]["genres"]
+genre_list = data[25]
    # a list of 25 anime (each one is a dictionary)
 
 
