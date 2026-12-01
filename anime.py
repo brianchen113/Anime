@@ -4,7 +4,6 @@ with open("jikan.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 anime_list = data["data"]
-genre_list = data[25]
    # a list of 25 anime (each one is a dictionary)
 
 
@@ -71,11 +70,3 @@ maximum(0, len(anime_list))
 # dictionary with a "name" key (for example, "Comedy").
 # Print the title of every anime that has the genre "Comedy".
 # -----------------------------------------------------------
-def find(x, y):
-    for genre in genre_list:
-        print(genre["name"])
-        if "Comedy" in genre["name"]: 
-            print(genre["name"])
-
-
-find(0, len(genre_list))
