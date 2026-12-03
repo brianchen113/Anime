@@ -70,3 +70,12 @@ maximum(0, len(anime_list))
 # dictionary with a "name" key (for example, "Comedy").
 # Print the title of every anime that has the genre "Comedy".
 # -----------------------------------------------------------
+def find(x, y):
+    genrelist = []
+    for item in anime_list:
+        for i in item["genres"]:
+            if "Comedy" in i["name"]:
+                genrelist.append(item["title"])
+    print(f"{', '.join(map(str, genrelist))} are all comedy anime. ")
+
+find(0, len(anime_list))
