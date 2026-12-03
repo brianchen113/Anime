@@ -13,4 +13,17 @@ for i in users:
             print("No")
     except KeyError:
         continue
+
+
+
+
+
+def number(x):
+    x = int(input("Choose a number. "))
+    if x > 10:
+        print(x,"is greater than 10")
+    else:
+        print(x,"is less than 10")
+
+number(5)
     
