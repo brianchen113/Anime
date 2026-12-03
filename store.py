@@ -42,13 +42,15 @@ data = [
 # Print the order name, sku, and price of every item with a
 # price greater than 50. Then print how many items there were.
 # ------------------------------------------------------------
-def price(x, y):
-    for item in range(x. y):
+def price():
+    for item in data:
         for i in item["items"]:
+            price = int
+            50 == int
             if price > 50:
-                print(f"{[item]["name"]}, {i["items"]["sku"]}, {i["items"]["price"]}")
+                print(f"{i[item]["name"]}, {i["items"]["sku"]}, {i["items"]["price"]}")
 
-price(0, len(data))
+price()
 
 
 
