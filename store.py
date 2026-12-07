@@ -45,8 +45,6 @@ data = [
 def price():
     for item in data:
         for i in item["items"]:
-            price = int
-            50 == int
             if price > 50:
                 print(f"{i[item]["name"]}, {i["items"]["sku"]}, {i["items"]["price"]}")
 
@@ -81,4 +79,4 @@ price()
 # Build a dictionary that counts how many times each tag
 # appears across ALL the items in ALL the orders.
 # Print the dictionary at the end.
-# ------------------------------------------------------------
+# -------------------------------------------------
