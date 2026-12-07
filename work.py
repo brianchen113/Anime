@@ -19,11 +19,11 @@ for i in users:
 
 
 def number(x):
-    x = int(input("Choose a number. "))
-    if x > 10:
-        print(x,"is greater than 10")
-    else:
-        print(x,"is less than 10")
+   for i in range(x):
+       x / (i + 1) == int
+       if x / (i + 1) == int:
+            print(x / i + 1)
 
-number(5)
+g = int(input("Choose a number"))
+number(g)
     
