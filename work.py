@@ -20,7 +20,6 @@ for i in users:
 
 def number(x):
    for i in range(x):
-       x / (i + 1) == int
        if x / (i + 1) == int:
             print(x / i + 1)
 
